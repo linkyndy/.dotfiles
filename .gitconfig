@@ -19,13 +19,9 @@
 	ui = true
 [credential]
 	helper = osxkeychain
-[diff]
-	tool = Kaleidoscope
 [difftool]
 	prompt = false
 	trustExitCode = true
-[difftool "Kaleidoscope"]
-	cmd = ksdiff --partial-changeset --relative-path \"$MERGED\" -- \"$LOCAL\" \"$REMOTE\"
 [filter "media"]
 	required = true
 	clean = git media clean %f
@@ -38,14 +34,9 @@
 	clean = git lfs clean %f
 	smudge = git lfs smudge %f
 	required = true
-[merge]
-	tool = Kaleidoscope
 [mergetool]
 	prompt = false
 	keepBackup = true
-[mergetool "Kaleidoscope"]
-	cmd = ksdiff --merge --output \"$MERGED\" --base \"$BASE\" -- \"$LOCAL\" --snapshot \"$REMOTE\" --snapshot
-	trustExitCode = true
 [push]
 	# Push the current branch to update a branch with the same name on the receiving end
 	default = current
