@@ -34,6 +34,10 @@ ln -sf "$HOME/.dotfiles/.gitconfig" "$HOME"
 ln -sf "$HOME/.dotfiles/.Brewfile" "$HOME"
 mkdir -p "$HOME/.codex"
 ln -sf "$HOME/.dotfiles/codex/AGENTS.md" "$HOME/.codex/AGENTS.md"
+mkdir -p "$HOME/.agents/skills"
+ln -sfn "$HOME/.dotfiles/.agents/skills/flow" "$HOME/.agents/skills/flow"
+mkdir -p "$HOME/.config/openspec"
+ln -sf "$HOME/.dotfiles/openspec/config.json" "$HOME/.config/openspec/config.json"
 mkdir -p "$HOME/.config/zed"
 ln -sf "$HOME/.dotfiles/zed/settings.json" "$HOME/.config/zed/settings.json"
 mkdir -p "$HOME/.config/solargraph"
@@ -44,6 +48,9 @@ echo "Configuring macOS..."
 
 echo "Installing Homebrew Bundle formulae..."
 brew bundle --file="$HOME/.dotfiles/.Brewfile"
+
+echo "Setting up OpenSpec skills..."
+openspec init "$HOME/.local/share/openspec/setup" --tools codex --scope global --no-animation
 
 if ! rbenv versions | grep -q "$ruby_version"; then
   echo "Installing Ruby $ruby_version..."

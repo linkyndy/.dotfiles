@@ -1,0 +1,16 @@
+{
+  "profile": "custom",
+  "workflows": [
+    "explore",
+    "propose",
+    "apply",
+    "update",
+    "sync",
+    "archive",
+    "verify"
+  ],
+  "skillsScope": "global",
+  "telemetry": {
+    "enabled": false
+  }
+}

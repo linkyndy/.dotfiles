@@ -38,6 +38,7 @@ cask 'postico'
 # AI
 cask 'chatgpt'
 cask 'codex'
+brew 'openspec'
 
 # Ruby
 brew 'ruby-build'

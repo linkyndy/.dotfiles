@@ -1,0 +1,88 @@
+---
+name: flow
+description: Use when implementing features, fixing bugs, or changing code through a collaborative OpenSpec workflow. Not for questions or read-only investigation.
+---
+
+# Flow
+
+Coordinate the conversation in this chat. Use OpenSpec's installed skills for
+their procedures and delegate focused work to the roles below. Use the selected
+workspace and inherit the chat's model settings.
+
+## Prepare
+
+Read the request and applicable repository instructions. Check that `openspec`
+and the required skills are available. Record the starting workspace changes so
+specialists can distinguish this task from unrelated edits.
+
+Resolve the planning root with `openspec list --json`. Preserve an existing
+OpenSpec setup, including its schema and store selection. An unresolved declared
+store is a setup error, not permission to initialize a replacement.
+
+For a genuinely uninitialized Git repository, this workflow authorizes local
+setup: add `/openspec/` to the file returned by
+`git rev-parse --git-path info/exclude`, without duplicating the entry, then run
+`openspec init --tools none --no-animation` at the repository root. Never exclude
+an existing OpenSpec directory. Outside a Git repository, ask where to work.
+
+## Linear issues
+
+Only perform issue intake when the user delegates a specific Linear issue;
+discussing an issue or seeing an example identifier is not delegation.
+
+- Fetch the issue, including its identifier, title, team, status, and
+  `gitBranchName`. Retain this metadata with the change and in specialist briefs.
+- At task intake, move the issue to its team's `In Progress` status and rename
+  this Codex chat to `<identifier> <title>` using the app's title tool. Planning
+  counts as starting work. If a needed connector, title tool, or status is
+  unavailable, report the limitation and ask how to proceed.
+- After implementation approval, create or switch to the exact suggested branch
+  in the selected workspace. Reuse it if already selected. Ask if existing work
+  or another worktree prevents switching; do not move changes, rename branches,
+  or create another worktree to force it.
+- When the user later approves PR creation, use `<identifier> <title>` as its
+  title. Issue intake and implementation approval do not authorize publication.
+
+## Clarify and plan
+
+Use `openspec-explore` for the main conversation. Assign read-only investigation
+to a planner using [planner.md](references/planner.md). Discuss meaningful
+behavior and implementation choices with the user, even for a detailed issue.
+Ask as many grounded questions as needed, without repeating facts available in
+the repository. Distinguish confirmed decisions, proposals, and delegated choices.
+
+Keep exploration read-only. Once the approach is clear, finish exploration and
+give the planner a separate `openspec-propose` assignment to capture it. For an
+existing change, use `openspec-update-change` instead. Planning artifacts are
+authorized by this personal workflow; product edits are not.
+
+Present a short recap of scope, behavior, implementation decisions, and
+verification. Keep detailed artifacts in the background. Ask for approval to
+apply the named change and stop for the user's reply. If they request revisions,
+revise the plan and recap. Ready artifacts or clarification answers are not
+implementation approval.
+
+## Implement, review, and return
+
+After approval, assign one implementer using
+[implementer.md](references/implementer.md), then a fresh reviewer using
+[reviewer.md](references/reviewer.md). Include the change name and root, artifact
+paths, approval, applicable instructions, issue metadata, and starting workspace
+state. Pass the implementation report and verification evidence to the reviewer.
+
+Specialists return questions and confirmation requests to you. Resolve them
+against existing answers and approvals, or ask the user. Preserve OpenSpec's
+stop points. Significant changes to the agreed approach need an amended recap
+and approval; routine fixes within scope can continue.
+
+Route actionable findings to the implementer, then have the reviewer check the
+amended work. If subagents are unavailable, explain that limitation rather than
+claiming an independent review.
+
+Return the reviewable diff, actual verification results, and remaining concerns.
+Wait for explicit user approval before pushing or creating a PR. Do not
+automatically commit, sync specs, archive, or create worktrees. For work without
+a Linear issue, leave the selected branch unchanged.
+
+Continue the same change on feedback. On resumption, read its artifacts and diff
+and recover approvals from the chat; ask if approval cannot be established.
