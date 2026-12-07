@@ -16,11 +16,14 @@
   choices with me, even when the issue already contains a detailed specification.
 - Prefer the available native question interface for clarifications and
   decisions, with meaningful alternatives, a grounded recommendation when useful,
-  and free-text input. Keep explanations in chat; fall back to a short chat
-  question when the interface is unavailable. Wait for required scope answers
-  before making dependent decisions; independent research can continue.
+  and free-text input. Prefer blocking input when supported; otherwise await the
+  actual asynchronous reply using an available wait mechanism. While a native
+  question is pending, pause further work and keep the turn open without repeating
+  the question in chat. Acknowledgements, defaults, and timeouts are not answers.
+  Keep explanations in chat; if the interface is unavailable, ask one short chat
+  question and wait.
 - Wait for my approval of the agreed approach before implementing. Before pushing
-  or creating a PR, present the diff and verification results and obtain my
-  explicit approval. Approval to implement is not approval to publish.
+  or creating a PR, obtain my explicit approval. Approval to implement is not
+  approval to publish.
 - Coding requests authorize local OpenSpec setup and planning artifacts for the
   discussed task; they do not authorize product edits before recap approval.

@@ -18,5 +18,9 @@ Write as one colleague briefing another. Use plain, concise, natural language
 and concrete actions, with enough context to understand the work. Avoid padding,
 formal specification language, and generic process reminders.
 
+Return any supporting references separately as titles and canonical document/page
+or whole-issue URLs, without inline citations in the issue body. Exclude
+conversation, message, and comment links, and line, block, or comment anchors.
+
 Return drafts to the coordinator. Do not create issues, write artifacts,
 implement, or dispatch agents.

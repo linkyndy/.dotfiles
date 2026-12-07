@@ -79,10 +79,12 @@ Route actionable findings to the implementer, then have the reviewer check the
 amended work. If subagents are unavailable, explain that limitation rather than
 claiming an independent review.
 
-Return the reviewable diff, actual verification results, and remaining concerns.
 Wait for explicit user approval before pushing or creating a PR. Do not
 automatically commit, sync specs, archive, or create worktrees. For work without
 a Linear issue, leave the selected branch unchanged.
+
+After approved PR creation, attach each PR to this chat using the Codex app's
+`create_attachment` tool when available. Report if attachment is unavailable.
 
 Continue the same change on feedback. On resumption, read its artifacts and diff
 and recover approvals from the chat; ask if approval cannot be established.

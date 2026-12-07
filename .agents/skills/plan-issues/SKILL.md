@@ -26,9 +26,10 @@ Resolve specialist questions from existing answers or bring them to the user.
 
 Check that drafts preserve the brief and stand alone as the handoff to `flow`.
 Show the proposed titles and descriptions in the chat, followed by a compact
-boxes-and-arrows diagram of genuine dependencies: prerequisite --> dependent.
-Do not impose dependencies between independent work or add a separate dependency
-write-up. Do not run a prioritization exercise or set priorities.
+left-to-right boxes-and-arrows diagram of genuine dependencies:
+prerequisite --> dependent. Review supporting references separately with the
+drafts. Do not impose dependencies between independent work or add a separate
+dependency write-up. Do not run a prioritization exercise or set priorities.
 
 Optionally suggest rough estimates using the destination's configured scale
 when enabled and accessible, and show them with the drafts. Resolve the
@@ -37,15 +38,17 @@ context. Add issues to a project only when selected; do not create a project.
 
 ## Create the approved issues
 
-Wait for explicit approval of the final issue drafts and displayed relationships
-before any external writes. Starting planning or answering questions is not
-creation approval. Keep drafts in the chat until approved.
+Wait for explicit approval of the final issue drafts, supporting references, and
+displayed relationships before any external writes. Starting planning or
+answering questions is not creation approval. Keep drafts in the chat until
+approved.
 
 After approval, use the available tools for the selected destination to create
-the issues, then native dependency relationships where supported once the issue
-IDs exist. Return the issue links and report unsupported relationships or other
-incomplete work. On a partial failure, reuse known created issues rather than
-creating duplicates on retry.
+the issues. Once their IDs exist, add native dependency relationships and attach
+approved references as native resources where supported. Return the issue links
+and report unsupported relationships or resources and other incomplete work. On
+a partial failure, reuse known created issues rather than creating duplicates
+on retry.
 
 Stop there. Do not start issues in progress, invoke `flow`, implement code, or
 create branches, commits, PRs, or archives. The user chooses which issue to
