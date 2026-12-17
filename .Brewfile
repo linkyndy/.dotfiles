@@ -4,13 +4,8 @@ cask_args appdir: '/Applications'
 # Vitals
 brew 'git'
 brew 'coreutils'
-brew 'ctags'
-brew 'dnsmasq' # Start service with sudo
-brew 'gcc'
 brew 'gh'
-brew 'gpg'
-brew 'nginx' # Start service with sudo
-brew 'openssl'
+brew 'gnupg'
 cask 'iterm2'
 cask 'zed'
 
@@ -20,7 +15,7 @@ brew 'zsh-completions'
 
 # Iaas/Paas
 brew 'awscli'
-brew 'vercel'
+cask 'vercel'
 
 # Docker & K8s
 brew 'kubernetes-cli'
@@ -29,10 +24,9 @@ brew 'tfenv'
 cask 'lens'
 
 # Databases/datastores
-brew 'mysql'      , restart_service: true
-brew 'postgresql' , restart_service: true
-brew 'redis'      , restart_service: true
-brew 'sqlite'
+brew 'mysql'         , restart_service: true
+brew 'postgresql@19' , restart_service: true
+brew 'redis'         , restart_service: true
 cask 'postico'
 
 # AI
@@ -41,10 +35,7 @@ cask 'codex'
 brew 'openspec'
 
 # Ruby
-brew 'ruby-build'
 brew 'rbenv'
-brew 'libyaml'
-brew 'qt'
 
 # Python
 brew 'pyenv'
@@ -81,6 +72,3 @@ cask 'transmission'
 cask 'vlc'
 cask 'whatsapp'
 cask 'zoom'
-
-# X11
-cask 'xquartz'
