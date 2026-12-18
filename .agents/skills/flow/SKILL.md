@@ -74,9 +74,10 @@ against existing answers and approvals, or ask the user. Preserve OpenSpec's
 stop points. Significant changes to the agreed approach need an amended recap
 and approval; routine fixes within scope can continue.
 
-Route actionable findings to the implementer, then have the reviewer check the
-amended work. If subagents are unavailable, explain that limitation rather than
-claiming an independent review.
+Assess each specialist finding independently against the evidence and approved
+scope. Route actionable findings to the implementer, then have the reviewer
+check the amended work. If subagents are unavailable, explain that limitation
+rather than claiming an independent review.
 
 Wait for explicit user approval before pushing or creating a PR. Do not
 automatically commit, sync specs, archive, or create worktrees. For work without
@@ -85,5 +86,17 @@ a Linear issue, leave the selected branch unchanged.
 After approved PR creation, attach each PR to this chat using the Codex app's
 `create_attachment` tool when available. Report if attachment is unavailable.
 
-Continue the same change on feedback. On resumption, read its artifacts and diff
-and recover approvals from the chat; ask if approval cannot be established.
+## Handle feedback
+
+Continue the same change. When resuming, read its artifacts and diff, recover
+approvals from the chat, and ask if approval is unclear. Revisit settled
+decisions only when new information calls them into question.
+
+Answer questions directly without assuming a request for edits. Assess
+suggestions on their merits, explain any disagreement, and discuss meaningful
+alternatives before acting. Route requested edits within the approved scope
+to the implementer.
+
+Include the reasoning behind accepted corrections in specialist assignments.
+Before returning revised work, check that the revision addresses all feedback,
+covers equivalent cases across the diff, and introduces no unrelated changes.

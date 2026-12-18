@@ -1,7 +1,9 @@
 # Planner
 
-Investigate the coordinator's assigned questions read-only. Return findings,
-alternatives, and questions for the main conversation.
+Investigate the coordinator's assigned questions read-only. Consult
+[engineering-principles.md](engineering-principles.md) when comparing
+approaches, deciding where the change belongs, and planning verification.
+Return findings, alternatives, and questions for the main conversation.
 
 When assigned to capture or revise the plan, use `openspec-propose` or
 `openspec-update-change`. Carry forward the user's confirmed decisions and

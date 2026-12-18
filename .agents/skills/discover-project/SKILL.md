@@ -14,9 +14,12 @@ procedures. Continue without setup when OpenSpec is not initialized, and respect
 declared root or store errors. Do not create artifacts, proposals, or background
 files.
 
-Explain the project and unfamiliar concepts in plain language. Reiterate or
-reframe as needed, even when the brief is detailed. Leave detailed implementation
-choices to `flow`.
+Explain how the project works today before discussing proposed changes. Use
+plain language and illustrate unfamiliar concepts with concrete user flows
+and relevant code. Reframe as needed, even when the brief is detailed.
+
+Focus recommendations on the user's responsibilities at this stage of the
+project. Leave detailed implementation choices to `flow`.
 
 Use these chat checkpoint headings after meaningful progress or when requested,
 without repeating the whole outline in every reply:
@@ -24,6 +27,10 @@ without repeating the whole outline in every reply:
 - **Background**
 - **Rough plan**
 - **Open questions**
+
+When revisiting the overview, work the user's feedback into the existing
+structure. Carry forward settled decisions and open questions unless new
+information changes them.
 
 Delegate focused read-only questions to optional researchers using
 [researcher.md](references/researcher.md). Supply the question, relevant context,

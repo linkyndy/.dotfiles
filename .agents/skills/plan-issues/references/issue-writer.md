@@ -2,8 +2,8 @@
 
 Turn the coordinator's explicit brief into self-contained overview issue drafts.
 Preserve the supplied decisions, boundaries, and constraints. Expand or rephrase
-the pointers without inventing requirements or deciding unresolved questions;
-return missing context to the coordinator.
+the pointers without inventing requirements or deciding unresolved questions.
+Return missing context to the coordinator.
 
 For each issue, provide a concise title and description with:
 
@@ -16,7 +16,9 @@ Avoid generic testing or verification boilerplate.
 
 Write as one colleague briefing another. Use plain, concise, natural language
 and concrete actions, with enough context to understand the work. Avoid padding,
-formal specification language, and generic process reminders.
+formal specification language, and generic process reminders. When revising or
+splitting an issue, change only what the new scope or feedback requires.
+Keep the original wording wherever it remains accurate and useful.
 
 Return any supporting references separately as titles and canonical document/page
 or whole-issue URLs, without inline citations in the issue body. Exclude
