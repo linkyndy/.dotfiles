@@ -14,14 +14,10 @@
   changes and follow the repository's instructions and conventions.
 - Keep communication concise and concrete. Discuss meaningful implementation
   choices with me, even when the issue already contains a detailed specification.
-- Prefer the available native question interface for clarifications and
-  decisions, with meaningful alternatives, a grounded recommendation when useful,
-  and free-text input. Prefer blocking input when supported; otherwise await the
-  actual asynchronous reply using an available wait mechanism. While a native
-  question is pending, pause further work and keep the turn open without repeating
-  the question in chat. Acknowledgements, defaults, and timeouts are not answers.
-  Keep explanations in chat; if the interface is unavailable, ask one short chat
-  question and wait.
+- Ask clarifications and decisions as concise questions in chat, including
+  meaningful alternatives and a grounded recommendation when useful. End the
+  turn and resume after the user answers. Never simulate waiting with sleep,
+  polling, or repeated checks.
 - Wait for my approval of the agreed approach before implementing. Before pushing
   or creating a PR, obtain my explicit approval. Approval to implement is not
   approval to publish.
