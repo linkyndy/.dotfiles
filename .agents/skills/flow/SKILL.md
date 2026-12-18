@@ -19,11 +19,10 @@ Resolve the planning root with `openspec list --json`. Preserve an existing
 OpenSpec setup, including its schema and store selection. An unresolved declared
 store is a setup error, not permission to initialize a replacement.
 
-For a genuinely uninitialized Git repository, this workflow authorizes local
-setup: add `/openspec/` to the file returned by
-`git rev-parse --git-path info/exclude`, without duplicating the entry, then run
-`openspec init --tools none --no-animation` at the repository root. Never exclude
-an existing OpenSpec directory. Outside a Git repository, ask where to work.
+For a genuinely uninitialized Git repository, run
+`openspec init --tools none --no-animation` at the repository root. Keep its
+OpenSpec files untracked unless the user explicitly asks to commit them. Outside
+a Git repository, ask where to work.
 
 ## Linear issues
 
