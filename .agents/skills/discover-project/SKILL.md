@@ -19,7 +19,7 @@ plain language and illustrate unfamiliar concepts with concrete user flows
 and relevant code. Reframe as needed, even when the brief is detailed.
 
 Focus recommendations on the user's responsibilities at this stage of the
-project. Leave detailed implementation choices to `flow`.
+project. Leave detailed implementation choices to `work-on-issue`.
 
 Use these chat checkpoint headings after meaningful progress or when requested,
 without repeating the whole outline in every reply:
@@ -39,4 +39,4 @@ source pointers, and constraints; discuss their findings with the user.
 Finish with the current overview and stop. Wait for the user's explicit
 instruction to start `plan-issues`; a clear direction or agreement with an
 explanation is not a handoff. Planning can continue in the same chat. Do not
-draft or create issues, invoke `flow`, or implement during discovery.
+draft or create issues, invoke `work-on-issue`, or implement during discovery.

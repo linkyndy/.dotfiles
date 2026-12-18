@@ -6,8 +6,9 @@
 - In the main chat, use `plan-issues` for requests to outline or draft issues
   from the conversation or a supplied brief. Discovery does not automatically
   advance to planning.
-- In the main chat, use the `flow` skill for requests to implement or change
-  code. Questions, explanations, and read-only investigations do not start it.
+- In the main chat, use the `work-on-issue` skill for requests to implement or
+  change code. Questions, explanations, and read-only investigations do not
+  start it.
 - Delegated specialists follow their assigned role rather than restarting a
   workflow.
 - Work in the checkout or worktree selected for this chat. Preserve unrelated

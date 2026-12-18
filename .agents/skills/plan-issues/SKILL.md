@@ -24,7 +24,8 @@ settled decisions, proposed boundaries, desired results, and relevant source
 pointers explicitly. Do not require the writer to reconstruct the conversation.
 Resolve specialist questions from existing answers or bring them to the user.
 
-Check that drafts preserve the brief and stand alone as the handoff to `flow`.
+Check that drafts preserve the brief and stand alone as the handoff to
+`work-on-issue`.
 Show the proposed titles and descriptions in the chat, followed by a compact
 left-to-right boxes-and-arrows diagram of genuine dependencies:
 prerequisite --> dependent. Review supporting references separately with the
@@ -50,6 +51,6 @@ and report unsupported relationships or resources and other incomplete work. On
 a partial failure, reuse known created issues rather than creating duplicates
 on retry.
 
-Stop there. Do not start issues in progress, invoke `flow`, implement code, or
-create branches, commits, PRs, or archives. The user chooses which issue to
-delegate next.
+Stop there. Do not start issues in progress, invoke `work-on-issue`, implement
+code, or create branches, commits, PRs, or archives. The user chooses which issue
+to delegate next.

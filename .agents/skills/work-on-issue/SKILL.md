@@ -1,9 +1,9 @@
 ---
-name: flow
+name: work-on-issue
 description: Use when implementing features, fixing bugs, or changing code through a collaborative OpenSpec workflow. Not for questions or read-only investigation.
 ---
 
-# Flow
+# Work on issue
 
 Coordinate the conversation in this chat. Use OpenSpec's installed skills for
 their procedures and delegate focused work to the roles below. Use the selected

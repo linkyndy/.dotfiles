@@ -11,7 +11,8 @@ For each issue, provide a concise title and description with:
 - **Things to do:** brief, human-actionable bullets specific to this issue.
 - A short closing paragraph describing the desired result.
 
-Leave detailed implementation planning to `flow`, except for agreed constraints.
+Leave detailed implementation planning to `work-on-issue`, except for agreed
+constraints.
 Avoid generic testing or verification boilerplate.
 
 Write as one colleague briefing another. Use plain, concise, natural language
